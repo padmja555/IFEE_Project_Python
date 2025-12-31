@@ -1,0 +1,12 @@
+1667373829312	geckodriver	INFO	Listening on 127.0.0.1:55743
+1667373832356	mozrunner::runner	INFO	Running command: "C:\\Users\\padma.DESKTOP-ODC64OD\\AppData\\Local\\Mozilla Firefox\\firefox.exe" "--marionette" "--remote-debugging-port" "55744" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\PADMA~1.DES\\AppData\\Local\\Temp\\rust_mozprofileQ7zdmC"
+1667373833102	Marionette	INFO	Marionette enabled
+1667373833113	Marionette	INFO	Listening on port 55753
+Read port: 55753
+WebDriver BiDi listening on ws://127.0.0.1:55744
+1667373833312	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\PADMA~1.DES\\AppData\\Local\\Temp\\rust_mozprofileQ7zdmC\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://127.0.0.1:55744/devtools/browser/85b10715-7e9f-4ddd-abb5-d4dcc103977a
+console.warn: LoginRecipes: "Falling back to a synchronous message for: https://ifee-prod.web.app."
+console.warn: LoginRecipes: "Falling back to a synchronous message for: https://ifee-prod.web.app."
+1667373873423	Marionette	INFO	Stopped listening on port 55753

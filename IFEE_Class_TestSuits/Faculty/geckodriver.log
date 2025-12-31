@@ -1,0 +1,432 @@
+1667477173913	geckodriver	INFO	Listening on 127.0.0.1:58303
+1667477177000	mozrunner::runner	INFO	Running command: "C:\\Users\\padma.DESKTOP-ODC64OD\\AppData\\Local\\Mozilla Firefox\\firefox.exe" "--marionette" "--remote-debugging-port" "58304" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\PADMA~1.DES\\AppData\\Local\\Temp\\rust_mozprofileAbHjW8"
+1667477177382	Marionette	INFO	Marionette enabled
+1667477177388	Marionette	INFO	Listening on port 58313
+Read port: 58313
+WebDriver BiDi listening on ws://127.0.0.1:58304
+1667477177514	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\PADMA~1.DES\\AppData\\Local\\Temp\\rust_mozprofileAbHjW8\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://127.0.0.1:58304/devtools/browser/979c0a25-7cf1-40e0-afcf-4eaccce1fa2d
+console.warn: LoginRecipes: "Falling back to a synchronous message for: https://ifee-prod.web.app."
+console.warn: LoginRecipes: "Falling back to a synchronous message for: https://ifee-prod.web.app."
+JavaScript error: resource://gre/actors/DateTimePickerChild.jsm, line 64: TypeError: aElement is null
+1667477400326	geckodriver	INFO	Listening on 127.0.0.1:61838
+1667477403383	mozrunner::runner	INFO	Running command: "C:\\Users\\padma.DESKTOP-ODC64OD\\AppData\\Local\\Mozilla Firefox\\firefox.exe" "--marionette" "--remote-debugging-port" "61839" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\PADMA~1.DES\\AppData\\Local\\Temp\\rust_mozprofile5yZw5K"
+1667477403715	Marionette	INFO	Marionette enabled
+1667477403721	Marionette	INFO	Listening on port 61848
+Read port: 61848
+WebDriver BiDi listening on ws://127.0.0.1:61839
+1667477403828	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\PADMA~1.DES\\AppData\\Local\\Temp\\rust_mozprofile5yZw5K\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://127.0.0.1:61839/devtools/browser/484bbc77-f779-4caf-9bd3-c532cf8be672
+console.warn: LoginRecipes: "Falling back to a synchronous message for: https://ifee-prod.web.app."
+console.warn: LoginRecipes: "Falling back to a synchronous message for: https://ifee-prod.web.app."
+JavaScript error: resource://gre/actors/DateTimePickerChild.jsm, line 64: TypeError: aElement is null
+1667477449853	Marionette	WARN	TimedPromise timed out after 500 ms: stacktrace:
+TimedPromise/<@chrome://remote/content/marionette/sync.js:236:24
+TimedPromise@chrome://remote/content/marionette/sync.js:221:10
+interaction.flushEventLoop@chrome://remote/content/marionette/interaction.js:431:10
+webdriverClickElement@chrome://remote/content/marionette/interaction.js:179:31
+1667477450153	Marionette	INFO	Stopped listening on port 61848
+1667477769912	geckodriver	INFO	Listening on 127.0.0.1:62317
+1667477772981	mozrunner::runner	INFO	Running command: "C:\\Users\\padma.DESKTOP-ODC64OD\\AppData\\Local\\Mozilla Firefox\\firefox.exe" "--marionette" "--remote-debugging-port" "62318" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\PADMA~1.DES\\AppData\\Local\\Temp\\rust_mozprofilelnr7hl"
+1667477773295	Marionette	INFO	Marionette enabled
+1667477773300	Marionette	INFO	Listening on port 62327
+Read port: 62327
+WebDriver BiDi listening on ws://127.0.0.1:62318
+1667477773402	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\PADMA~1.DES\\AppData\\Local\\Temp\\rust_mozprofilelnr7hl\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://127.0.0.1:62318/devtools/browser/52b56d9e-4f0e-4455-83f2-da5c9fc74300
+console.warn: LoginRecipes: "Falling back to a synchronous message for: https://ifee-prod.web.app."
+console.warn: LoginRecipes: "Falling back to a synchronous message for: https://ifee-prod.web.app."
+1667477795410	Marionette	WARN	TimedPromise timed out after 500 ms: stacktrace:
+TimedPromise/<@chrome://remote/content/marionette/sync.js:236:24
+TimedPromise@chrome://remote/content/marionette/sync.js:221:10
+interaction.flushEventLoop@chrome://remote/content/marionette/interaction.js:431:10
+webdriverClickElement@chrome://remote/content/marionette/interaction.js:179:31
+JavaScript error: resource://gre/actors/DateTimePickerChild.jsm, line 64: TypeError: aElement is null
+1667477796226	Marionette	WARN	TimedPromise timed out after 500 ms: stacktrace:
+TimedPromise/<@chrome://remote/content/marionette/sync.js:236:24
+TimedPromise@chrome://remote/content/marionette/sync.js:221:10
+interaction.flushEventLoop@chrome://remote/content/marionette/interaction.js:431:10
+webdriverClickElement@chrome://remote/content/marionette/interaction.js:179:31
+1667477801606	Marionette	WARN	TimedPromise timed out after 500 ms: stacktrace:
+TimedPromise/<@chrome://remote/content/marionette/sync.js:236:24
+TimedPromise@chrome://remote/content/marionette/sync.js:221:10
+interaction.flushEventLoop@chrome://remote/content/marionette/interaction.js:431:10
+webdriverClickElement@chrome://remote/content/marionette/interaction.js:179:31
+1667477822418	Marionette	WARN	TimedPromise timed out after 500 ms: stacktrace:
+TimedPromise/<@chrome://remote/content/marionette/sync.js:236:24
+TimedPromise@chrome://remote/content/marionette/sync.js:221:10
+interaction.flushEventLoop@chrome://remote/content/marionette/interaction.js:431:10
+webdriverClickElement@chrome://remote/content/marionette/interaction.js:179:31
+1667477822838	Marionette	INFO	Stopped listening on port 62327
+[Parent 18448, IPC I/O Parent] WARNING: file /builds/worker/checkouts/gecko/ipc/chromium/src/base/process_util_win.cc:167
+1667481526084	geckodriver	INFO	Listening on 127.0.0.1:51413
+1667481529158	mozrunner::runner	INFO	Running command: "C:\\Users\\padma.DESKTOP-ODC64OD\\AppData\\Local\\Mozilla Firefox\\firefox.exe" "--marionette" "--remote-debugging-port" "51414" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\PADMA~1.DES\\AppData\\Local\\Temp\\rust_mozprofile34TWpT"
+1667481529497	Marionette	INFO	Marionette enabled
+1667481529503	Marionette	INFO	Listening on port 51423
+WebDriver BiDi listening on ws://127.0.0.1:51414
+Read port: 51423
+1667481529746	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\PADMA~1.DES\\AppData\\Local\\Temp\\rust_mozprofile34TWpT\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://127.0.0.1:51414/devtools/browser/dc7c9bac-5a0c-4092-b28c-4bc58212206e
+console.warn: LoginRecipes: "Falling back to a synchronous message for: https://ifee-prod.web.app."
+console.warn: LoginRecipes: "Falling back to a synchronous message for: https://ifee-prod.web.app."
+1667481555382	Marionette	WARN	TimedPromise timed out after 500 ms: stacktrace:
+TimedPromise/<@chrome://remote/content/marionette/sync.js:236:24
+TimedPromise@chrome://remote/content/marionette/sync.js:221:10
+interaction.flushEventLoop@chrome://remote/content/marionette/interaction.js:431:10
+webdriverClickElement@chrome://remote/content/marionette/interaction.js:179:31
+1667481556130	Marionette	WARN	TimedPromise timed out after 500 ms: stacktrace:
+TimedPromise/<@chrome://remote/content/marionette/sync.js:236:24
+TimedPromise@chrome://remote/content/marionette/sync.js:221:10
+interaction.flushEventLoop@chrome://remote/content/marionette/interaction.js:431:10
+webdriverClickElement@chrome://remote/content/marionette/interaction.js:179:31
+1667481565619	Marionette	WARN	TimedPromise timed out after 500 ms: stacktrace:
+TimedPromise/<@chrome://remote/content/marionette/sync.js:236:24
+TimedPromise@chrome://remote/content/marionette/sync.js:221:10
+interaction.flushEventLoop@chrome://remote/content/marionette/interaction.js:431:10
+webdriverClickElement@chrome://remote/content/marionette/interaction.js:179:31
+JavaScript error: resource://gre/actors/DateTimePickerChild.jsm, line 64: TypeError: aElement is null
+1667481566563	Marionette	WARN	TimedPromise timed out after 500 ms: stacktrace:
+TimedPromise/<@chrome://remote/content/marionette/sync.js:236:24
+TimedPromise@chrome://remote/content/marionette/sync.js:221:10
+interaction.flushEventLoop@chrome://remote/content/marionette/interaction.js:431:10
+webdriverClickElement@chrome://remote/content/marionette/interaction.js:179:31
+1667481567283	Marionette	WARN	TimedPromise timed out after 500 ms: stacktrace:
+TimedPromise/<@chrome://remote/content/marionette/sync.js:236:24
+TimedPromise@chrome://remote/content/marionette/sync.js:221:10
+interaction.flushEventLoop@chrome://remote/content/marionette/interaction.js:431:10
+webdriverClickElement@chrome://remote/content/marionette/interaction.js:179:31
+1667481572036	Marionette	WARN	TimedPromise timed out after 500 ms: stacktrace:
+TimedPromise/<@chrome://remote/content/marionette/sync.js:236:24
+TimedPromise@chrome://remote/content/marionette/sync.js:221:10
+interaction.flushEventLoop@chrome://remote/content/marionette/interaction.js:431:10
+webdriverClickElement@chrome://remote/content/marionette/interaction.js:179:31
+1667481592818	Marionette	WARN	TimedPromise timed out after 500 ms: stacktrace:
+TimedPromise/<@chrome://remote/content/marionette/sync.js:236:24
+TimedPromise@chrome://remote/content/marionette/sync.js:221:10
+interaction.flushEventLoop@chrome://remote/content/marionette/interaction.js:431:10
+webdriverClickElement@chrome://remote/content/marionette/interaction.js:179:31
+1667481594251	Marionette	WARN	TimedPromise timed out after 500 ms: stacktrace:
+TimedPromise/<@chrome://remote/content/marionette/sync.js:236:24
+TimedPromise@chrome://remote/content/marionette/sync.js:221:10
+interaction.flushEventLoop@chrome://remote/content/marionette/interaction.js:431:10
+webdriverClickElement@chrome://remote/content/marionette/interaction.js:179:31
+1667481596994	Marionette	WARN	TimedPromise timed out after 500 ms: stacktrace:
+TimedPromise/<@chrome://remote/content/marionette/sync.js:236:24
+TimedPromise@chrome://remote/content/marionette/sync.js:221:10
+interaction.flushEventLoop@chrome://remote/content/marionette/interaction.js:431:10
+webdriverClickElement@chrome://remote/content/marionette/interaction.js:179:31
+1667481603619	Marionette	WARN	TimedPromise timed out after 500 ms: stacktrace:
+TimedPromise/<@chrome://remote/content/marionette/sync.js:236:24
+TimedPromise@chrome://remote/content/marionette/sync.js:221:10
+interaction.flushEventLoop@chrome://remote/content/marionette/interaction.js:431:10
+webdriverClickElement@chrome://remote/content/marionette/interaction.js:179:31
+1667481606362	Marionette	WARN	TimedPromise timed out after 500 ms: stacktrace:
+TimedPromise/<@chrome://remote/content/marionette/sync.js:236:24
+TimedPromise@chrome://remote/content/marionette/sync.js:221:10
+interaction.flushEventLoop@chrome://remote/content/marionette/interaction.js:431:10
+webdriverClickElement@chrome://remote/content/marionette/interaction.js:179:31
+1667481612837	Marionette	WARN	TimedPromise timed out after 500 ms: stacktrace:
+TimedPromise/<@chrome://remote/content/marionette/sync.js:236:24
+TimedPromise@chrome://remote/content/marionette/sync.js:221:10
+interaction.flushEventLoop@chrome://remote/content/marionette/interaction.js:431:10
+webdriverClickElement@chrome://remote/content/marionette/interaction.js:179:31
+1667481620624	Marionette	INFO	Stopped listening on port 51423
+1667497771330	geckodriver	INFO	Listening on 127.0.0.1:54693
+1667497774378	mozrunner::runner	INFO	Running command: "C:\\Users\\padma.DESKTOP-ODC64OD\\AppData\\Local\\Mozilla Firefox\\firefox.exe" "--marionette" "--remote-debugging-port" "54694" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\PADMA~1.DES\\AppData\\Local\\Temp\\rust_mozprofileOspQSN"
+1667497774817	Marionette	INFO	Marionette enabled
+1667497774823	Marionette	INFO	Listening on port 54703
+WebDriver BiDi listening on ws://127.0.0.1:54694
+Read port: 54703
+1667497775102	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\PADMA~1.DES\\AppData\\Local\\Temp\\rust_mozprofileOspQSN\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://127.0.0.1:54694/devtools/browser/afcba5ba-f0c1-4c5a-93a3-a741529173e8
+console.warn: LoginRecipes: "Falling back to a synchronous message for: https://ifee-prod.web.app."
+console.warn: LoginRecipes: "Falling back to a synchronous message for: https://ifee-prod.web.app."
+1667497800957	Marionette	WARN	TimedPromise timed out after 500 ms: stacktrace:
+TimedPromise/<@chrome://remote/content/marionette/sync.js:236:24
+TimedPromise@chrome://remote/content/marionette/sync.js:221:10
+interaction.flushEventLoop@chrome://remote/content/marionette/interaction.js:431:10
+webdriverClickElement@chrome://remote/content/marionette/interaction.js:179:31
+1667497801709	Marionette	WARN	TimedPromise timed out after 500 ms: stacktrace:
+TimedPromise/<@chrome://remote/content/marionette/sync.js:236:24
+TimedPromise@chrome://remote/content/marionette/sync.js:221:10
+interaction.flushEventLoop@chrome://remote/content/marionette/interaction.js:431:10
+webdriverClickElement@chrome://remote/content/marionette/interaction.js:179:31
+1667497806069	Marionette	WARN	TimedPromise timed out after 500 ms: stacktrace:
+TimedPromise/<@chrome://remote/content/marionette/sync.js:236:24
+TimedPromise@chrome://remote/content/marionette/sync.js:221:10
+interaction.flushEventLoop@chrome://remote/content/marionette/interaction.js:431:10
+webdriverClickElement@chrome://remote/content/marionette/interaction.js:179:31
+JavaScript error: resource://gre/actors/DateTimePickerChild.jsm, line 64: TypeError: aElement is null
+1667497806934	Marionette	WARN	TimedPromise timed out after 500 ms: stacktrace:
+TimedPromise/<@chrome://remote/content/marionette/sync.js:236:24
+TimedPromise@chrome://remote/content/marionette/sync.js:221:10
+interaction.flushEventLoop@chrome://remote/content/marionette/interaction.js:431:10
+webdriverClickElement@chrome://remote/content/marionette/interaction.js:179:31
+1667497812133	Marionette	WARN	TimedPromise timed out after 500 ms: stacktrace:
+TimedPromise/<@chrome://remote/content/marionette/sync.js:236:24
+TimedPromise@chrome://remote/content/marionette/sync.js:221:10
+interaction.flushEventLoop@chrome://remote/content/marionette/interaction.js:431:10
+webdriverClickElement@chrome://remote/content/marionette/interaction.js:179:31
+1667497824842	Marionette	INFO	Stopped listening on port 54703
+JavaScript error: resource://gre/modules/AsyncShutdown.jsm, line 719: Error: Phase "Sqlite.jsm: wait until all connections are closed" is finished, it is too late to register completion condition "protections.sqlite#0: waiting for shutdown"
+1667497901872	geckodriver	INFO	Listening on 127.0.0.1:55095
+1667497904946	mozrunner::runner	INFO	Running command: "C:\\Users\\padma.DESKTOP-ODC64OD\\AppData\\Local\\Mozilla Firefox\\firefox.exe" "--marionette" "--remote-debugging-port" "55096" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\PADMA~1.DES\\AppData\\Local\\Temp\\rust_mozprofilevswPzb"
+1667497905402	Marionette	INFO	Marionette enabled
+1667497905408	Marionette	INFO	Listening on port 55108
+Read port: 55108
+WebDriver BiDi listening on ws://127.0.0.1:55096
+1667497905529	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\PADMA~1.DES\\AppData\\Local\\Temp\\rust_mozprofilevswPzb\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://127.0.0.1:55096/devtools/browser/2c630946-5867-4907-a1a6-eb0b4e6e6625
+console.warn: LoginRecipes: "Falling back to a synchronous message for: https://ifee-prod.web.app."
+console.warn: LoginRecipes: "Falling back to a synchronous message for: https://ifee-prod.web.app."
+1667498048781	Marionette	WARN	TimedPromise timed out after 500 ms: stacktrace:
+TimedPromise/<@chrome://remote/content/marionette/sync.js:236:24
+TimedPromise@chrome://remote/content/marionette/sync.js:221:10
+interaction.flushEventLoop@chrome://remote/content/marionette/interaction.js:431:10
+webdriverClickElement@chrome://remote/content/marionette/interaction.js:179:31
+1667498053537	Marionette	WARN	TimedPromise timed out after 500 ms: stacktrace:
+TimedPromise/<@chrome://remote/content/marionette/sync.js:236:24
+TimedPromise@chrome://remote/content/marionette/sync.js:221:10
+interaction.flushEventLoop@chrome://remote/content/marionette/interaction.js:431:10
+webdriverClickElement@chrome://remote/content/marionette/interaction.js:179:31
+1667498054630	Marionette	WARN	TimedPromise timed out after 500 ms: stacktrace:
+TimedPromise/<@chrome://remote/content/marionette/sync.js:236:24
+TimedPromise@chrome://remote/content/marionette/sync.js:221:10
+interaction.flushEventLoop@chrome://remote/content/marionette/interaction.js:431:10
+webdriverClickElement@chrome://remote/content/marionette/interaction.js:179:31
+1667498062428	Marionette	WARN	TimedPromise timed out after 500 ms: stacktrace:
+TimedPromise/<@chrome://remote/content/marionette/sync.js:236:24
+TimedPromise@chrome://remote/content/marionette/sync.js:221:10
+interaction.flushEventLoop@chrome://remote/content/marionette/interaction.js:431:10
+webdriverClickElement@chrome://remote/content/marionette/interaction.js:179:31
+1667498062783	Marionette	INFO	Stopped listening on port 55108
+1667540109908	geckodriver	INFO	Listening on 127.0.0.1:55731
+1667540113014	mozrunner::runner	INFO	Running command: "C:\\Users\\padma.DESKTOP-ODC64OD\\AppData\\Local\\Mozilla Firefox\\firefox.exe" "--marionette" "--remote-debugging-port" "55732" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\PADMA~1.DES\\AppData\\Local\\Temp\\rust_mozprofileacfkkn"
+1667540113546	Marionette	INFO	Marionette enabled
+1667540113553	Marionette	INFO	Listening on port 55750
+Read port: 55750
+WebDriver BiDi listening on ws://127.0.0.1:55732
+1667540113689	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\PADMA~1.DES\\AppData\\Local\\Temp\\rust_mozprofileacfkkn\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://127.0.0.1:55732/devtools/browser/e914f4b8-e68a-4723-9349-0461f023d77c
+console.warn: LoginRecipes: "Falling back to a synchronous message for: https://ifee-prod.web.app."
+console.warn: LoginRecipes: "Falling back to a synchronous message for: https://ifee-prod.web.app."
+1667540148609	Marionette	INFO	Stopped listening on port 55750
+1667540881454	geckodriver	INFO	Listening on 127.0.0.1:56268
+1667540884512	mozrunner::runner	INFO	Running command: "C:\\Users\\padma.DESKTOP-ODC64OD\\AppData\\Local\\Mozilla Firefox\\firefox.exe" "--marionette" "--remote-debugging-port" "56269" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\PADMA~1.DES\\AppData\\Local\\Temp\\rust_mozprofileONY4zz"
+1667540885055	Marionette	INFO	Marionette enabled
+1667540885063	Marionette	INFO	Listening on port 56287
+Read port: 56287
+WebDriver BiDi listening on ws://127.0.0.1:56269
+1667540885202	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\PADMA~1.DES\\AppData\\Local\\Temp\\rust_mozprofileONY4zz\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://127.0.0.1:56269/devtools/browser/37abf484-1856-49ed-a5d4-c19b2b113007
+console.warn: LoginRecipes: "Falling back to a synchronous message for: https://ifee-prod.web.app."
+console.warn: LoginRecipes: "Falling back to a synchronous message for: https://ifee-prod.web.app."
+1667540895456	Marionette	WARN	TimedPromise timed out after 500 ms: stacktrace:
+TimedPromise/<@chrome://remote/content/marionette/sync.js:236:24
+TimedPromise@chrome://remote/content/marionette/sync.js:221:10
+interaction.flushEventLoop@chrome://remote/content/marionette/interaction.js:431:10
+webdriverClickElement@chrome://remote/content/marionette/interaction.js:179:31
+1667540910997	Marionette	INFO	Stopped listening on port 56287
+1667540965151	geckodriver	INFO	Listening on 127.0.0.1:56584
+1667540968203	mozrunner::runner	INFO	Running command: "C:\\Users\\padma.DESKTOP-ODC64OD\\AppData\\Local\\Mozilla Firefox\\firefox.exe" "--marionette" "--remote-debugging-port" "56585" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\PADMA~1.DES\\AppData\\Local\\Temp\\rust_mozprofile5uP1dq"
+1667540968649	Marionette	INFO	Marionette enabled
+1667540968655	Marionette	INFO	Listening on port 56596
+WebDriver BiDi listening on ws://127.0.0.1:56585
+Read port: 56596
+1667540968891	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\PADMA~1.DES\\AppData\\Local\\Temp\\rust_mozprofile5uP1dq\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://127.0.0.1:56585/devtools/browser/68032552-16b7-43d5-b0b9-3e23ed56cf56
+console.warn: LoginRecipes: "Falling back to a synchronous message for: https://ifee-prod.web.app."
+console.warn: LoginRecipes: "Falling back to a synchronous message for: https://ifee-prod.web.app."
+1667540993607	Marionette	WARN	TimedPromise timed out after 500 ms: stacktrace:
+TimedPromise/<@chrome://remote/content/marionette/sync.js:236:24
+TimedPromise@chrome://remote/content/marionette/sync.js:221:10
+interaction.flushEventLoop@chrome://remote/content/marionette/interaction.js:431:10
+webdriverClickElement@chrome://remote/content/marionette/interaction.js:179:31
+1667541002951	Marionette	WARN	TimedPromise timed out after 500 ms: stacktrace:
+TimedPromise/<@chrome://remote/content/marionette/sync.js:236:24
+TimedPromise@chrome://remote/content/marionette/sync.js:221:10
+interaction.flushEventLoop@chrome://remote/content/marionette/interaction.js:431:10
+webdriverClickElement@chrome://remote/content/marionette/interaction.js:179:31
+1667541012701	Marionette	WARN	TimedPromise timed out after 500 ms: stacktrace:
+TimedPromise/<@chrome://remote/content/marionette/sync.js:236:24
+TimedPromise@chrome://remote/content/marionette/sync.js:221:10
+interaction.flushEventLoop@chrome://remote/content/marionette/interaction.js:431:10
+webdriverClickElement@chrome://remote/content/marionette/interaction.js:179:31
+1667541029485	Marionette	WARN	TimedPromise timed out after 500 ms: stacktrace:
+TimedPromise/<@chrome://remote/content/marionette/sync.js:236:24
+TimedPromise@chrome://remote/content/marionette/sync.js:221:10
+interaction.flushEventLoop@chrome://remote/content/marionette/interaction.js:431:10
+webdriverClickElement@chrome://remote/content/marionette/interaction.js:179:31
+1667541036247	Marionette	WARN	TimedPromise timed out after 500 ms: stacktrace:
+TimedPromise/<@chrome://remote/content/marionette/sync.js:236:24
+TimedPromise@chrome://remote/content/marionette/sync.js:221:10
+interaction.flushEventLoop@chrome://remote/content/marionette/interaction.js:431:10
+webdriverClickElement@chrome://remote/content/marionette/interaction.js:179:31
+1667541052967	Marionette	WARN	TimedPromise timed out after 500 ms: stacktrace:
+TimedPromise/<@chrome://remote/content/marionette/sync.js:236:24
+TimedPromise@chrome://remote/content/marionette/sync.js:221:10
+interaction.flushEventLoop@chrome://remote/content/marionette/interaction.js:431:10
+webdriverClickElement@chrome://remote/content/marionette/interaction.js:179:31
+1667541059722	Marionette	WARN	TimedPromise timed out after 500 ms: stacktrace:
+TimedPromise/<@chrome://remote/content/marionette/sync.js:236:24
+TimedPromise@chrome://remote/content/marionette/sync.js:221:10
+interaction.flushEventLoop@chrome://remote/content/marionette/interaction.js:431:10
+webdriverClickElement@chrome://remote/content/marionette/interaction.js:179:31
+1667541075121	Marionette	INFO	Stopped listening on port 56596
+1667552373805	geckodriver	INFO	Listening on 127.0.0.1:60219
+1667552376868	mozrunner::runner	INFO	Running command: "C:\\Users\\padma.DESKTOP-ODC64OD\\AppData\\Local\\Mozilla Firefox\\firefox.exe" "--marionette" "--remote-debugging-port" "60220" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\PADMA~1.DES\\AppData\\Local\\Temp\\rust_mozprofileLl87of"
+1667552378102	Marionette	INFO	Marionette enabled
+1667552378109	Marionette	INFO	Listening on port 60231
+WebDriver BiDi listening on ws://127.0.0.1:60220
+Read port: 60231
+1667552378337	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\PADMA~1.DES\\AppData\\Local\\Temp\\rust_mozprofileLl87of\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://127.0.0.1:60220/devtools/browser/5edd8fe1-9c0f-4eaa-ab25-6fb52332c084
+console.warn: LoginRecipes: "Falling back to a synchronous message for: https://ifee-prod.web.app."
+console.warn: LoginRecipes: "Falling back to a synchronous message for: https://ifee-prod.web.app."
+1667552415280	Marionette	INFO	Stopped listening on port 60231
+1667554987885	geckodriver	INFO	Listening on 127.0.0.1:60734
+1667554990940	mozrunner::runner	INFO	Running command: "C:\\Users\\padma.DESKTOP-ODC64OD\\AppData\\Local\\Mozilla Firefox\\firefox.exe" "--marionette" "--remote-debugging-port" "60735" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\PADMA~1.DES\\AppData\\Local\\Temp\\rust_mozprofilekPef1f"
+1667554991293	Marionette	INFO	Marionette enabled
+1667554991300	Marionette	INFO	Listening on port 60744
+WebDriver BiDi listening on ws://127.0.0.1:60735
+Read port: 60744
+1667554991533	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\PADMA~1.DES\\AppData\\Local\\Temp\\rust_mozprofilekPef1f\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://127.0.0.1:60735/devtools/browser/d023684a-666d-418c-8ff5-21e83881c88b
+console.warn: LoginRecipes: "Falling back to a synchronous message for: https://ifee-prod.web.app."
+console.warn: LoginRecipes: "Falling back to a synchronous message for: https://ifee-prod.web.app."
+1667555001009	Marionette	WARN	TimedPromise timed out after 500 ms: stacktrace:
+TimedPromise/<@chrome://remote/content/marionette/sync.js:236:24
+TimedPromise@chrome://remote/content/marionette/sync.js:221:10
+interaction.flushEventLoop@chrome://remote/content/marionette/interaction.js:431:10
+webdriverClickElement@chrome://remote/content/marionette/interaction.js:179:31
+1667555016569	Marionette	INFO	Stopped listening on port 60744
+1667555147888	geckodriver	INFO	Listening on 127.0.0.1:61007
+1667555150952	mozrunner::runner	INFO	Running command: "C:\\Users\\padma.DESKTOP-ODC64OD\\AppData\\Local\\Mozilla Firefox\\firefox.exe" "--marionette" "--remote-debugging-port" "61008" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\PADMA~1.DES\\AppData\\Local\\Temp\\rust_mozprofiletQnvRr"
+1667555151330	Marionette	INFO	Marionette enabled
+1667555151337	Marionette	INFO	Listening on port 61017
+Read port: 61017
+WebDriver BiDi listening on ws://127.0.0.1:61008
+1667555151568	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\PADMA~1.DES\\AppData\\Local\\Temp\\rust_mozprofiletQnvRr\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://127.0.0.1:61008/devtools/browser/e298ad01-584e-424a-b383-b38ffe8de15d
+console.warn: LoginRecipes: "Falling back to a synchronous message for: https://ifee-prod.web.app."
+console.warn: LoginRecipes: "Falling back to a synchronous message for: https://ifee-prod.web.app."
+1667555203859	Marionette	WARN	TimedPromise timed out after 500 ms: stacktrace:
+TimedPromise/<@chrome://remote/content/marionette/sync.js:236:24
+TimedPromise@chrome://remote/content/marionette/sync.js:221:10
+interaction.flushEventLoop@chrome://remote/content/marionette/interaction.js:431:10
+webdriverClickElement@chrome://remote/content/marionette/interaction.js:179:31
+1667555225508	Marionette	WARN	TimedPromise timed out after 500 ms: stacktrace:
+TimedPromise/<@chrome://remote/content/marionette/sync.js:236:24
+TimedPromise@chrome://remote/content/marionette/sync.js:221:10
+interaction.flushEventLoop@chrome://remote/content/marionette/interaction.js:431:10
+webdriverClickElement@chrome://remote/content/marionette/interaction.js:179:31
+1667555232269	Marionette	WARN	TimedPromise timed out after 500 ms: stacktrace:
+TimedPromise/<@chrome://remote/content/marionette/sync.js:236:24
+TimedPromise@chrome://remote/content/marionette/sync.js:221:10
+interaction.flushEventLoop@chrome://remote/content/marionette/interaction.js:431:10
+webdriverClickElement@chrome://remote/content/marionette/interaction.js:179:31
+1667555253868	Marionette	WARN	TimedPromise timed out after 500 ms: stacktrace:
+TimedPromise/<@chrome://remote/content/marionette/sync.js:236:24
+TimedPromise@chrome://remote/content/marionette/sync.js:221:10
+interaction.flushEventLoop@chrome://remote/content/marionette/interaction.js:431:10
+webdriverClickElement@chrome://remote/content/marionette/interaction.js:179:31
+1667555260614	Marionette	WARN	TimedPromise timed out after 500 ms: stacktrace:
+TimedPromise/<@chrome://remote/content/marionette/sync.js:236:24
+TimedPromise@chrome://remote/content/marionette/sync.js:221:10
+interaction.flushEventLoop@chrome://remote/content/marionette/interaction.js:431:10
+webdriverClickElement@chrome://remote/content/marionette/interaction.js:179:31
+1667555280993	Marionette	INFO	Stopped listening on port 61017
+1667555309936	geckodriver	INFO	Listening on 127.0.0.1:61375
+1667555312965	mozrunner::runner	INFO	Running command: "C:\\Users\\padma.DESKTOP-ODC64OD\\AppData\\Local\\Mozilla Firefox\\firefox.exe" "--marionette" "--remote-debugging-port" "61376" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\PADMA~1.DES\\AppData\\Local\\Temp\\rust_mozprofilevorywJ"
+1667555313357	Marionette	INFO	Marionette enabled
+1667555313363	Marionette	INFO	Listening on port 61385
+Read port: 61385
+WebDriver BiDi listening on ws://127.0.0.1:61376
+1667555313474	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\PADMA~1.DES\\AppData\\Local\\Temp\\rust_mozprofilevorywJ\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://127.0.0.1:61376/devtools/browser/5655ca77-ea20-4d6d-a2f1-b5f9667ca46c
+console.warn: LoginRecipes: "Falling back to a synchronous message for: https://ifee-prod.web.app."
+console.warn: LoginRecipes: "Falling back to a synchronous message for: https://ifee-prod.web.app."
+1667555365715	Marionette	WARN	TimedPromise timed out after 500 ms: stacktrace:
+TimedPromise/<@chrome://remote/content/marionette/sync.js:236:24
+TimedPromise@chrome://remote/content/marionette/sync.js:221:10
+interaction.flushEventLoop@chrome://remote/content/marionette/interaction.js:431:10
+webdriverClickElement@chrome://remote/content/marionette/interaction.js:179:31
+1667555387401	Marionette	WARN	TimedPromise timed out after 500 ms: stacktrace:
+TimedPromise/<@chrome://remote/content/marionette/sync.js:236:24
+TimedPromise@chrome://remote/content/marionette/sync.js:221:10
+interaction.flushEventLoop@chrome://remote/content/marionette/interaction.js:431:10
+webdriverClickElement@chrome://remote/content/marionette/interaction.js:179:31
+1667555394150	Marionette	WARN	TimedPromise timed out after 500 ms: stacktrace:
+TimedPromise/<@chrome://remote/content/marionette/sync.js:236:24
+TimedPromise@chrome://remote/content/marionette/sync.js:221:10
+interaction.flushEventLoop@chrome://remote/content/marionette/interaction.js:431:10
+webdriverClickElement@chrome://remote/content/marionette/interaction.js:179:31
+1667555414894	Marionette	WARN	TimedPromise timed out after 500 ms: stacktrace:
+TimedPromise/<@chrome://remote/content/marionette/sync.js:236:24
+TimedPromise@chrome://remote/content/marionette/sync.js:221:10
+interaction.flushEventLoop@chrome://remote/content/marionette/interaction.js:431:10
+webdriverClickElement@chrome://remote/content/marionette/interaction.js:179:31
+1667555419673	Marionette	WARN	TimedPromise timed out after 500 ms: stacktrace:
+TimedPromise/<@chrome://remote/content/marionette/sync.js:236:24
+TimedPromise@chrome://remote/content/marionette/sync.js:221:10
+interaction.flushEventLoop@chrome://remote/content/marionette/interaction.js:431:10
+webdriverClickElement@chrome://remote/content/marionette/interaction.js:179:31
+1667555421444	Marionette	WARN	TimedPromise timed out after 500 ms: stacktrace:
+TimedPromise/<@chrome://remote/content/marionette/sync.js:236:24
+TimedPromise@chrome://remote/content/marionette/sync.js:221:10
+interaction.flushEventLoop@chrome://remote/content/marionette/interaction.js:431:10
+webdriverClickElement@chrome://remote/content/marionette/interaction.js:179:31
+1667555428206	Marionette	WARN	TimedPromise timed out after 500 ms: stacktrace:
+TimedPromise/<@chrome://remote/content/marionette/sync.js:236:24
+TimedPromise@chrome://remote/content/marionette/sync.js:221:10
+interaction.flushEventLoop@chrome://remote/content/marionette/interaction.js:431:10
+webdriverClickElement@chrome://remote/content/marionette/interaction.js:179:31
+1667555448536	Marionette	INFO	Stopped listening on port 61385
+1667557495893	geckodriver	INFO	Listening on 127.0.0.1:62473
+1667557544186	geckodriver	INFO	Listening on 127.0.0.1:62477
+1667557547255	mozrunner::runner	INFO	Running command: "C:\\Users\\padma.DESKTOP-ODC64OD\\AppData\\Local\\Mozilla Firefox\\firefox.exe" "--marionette" "--remote-debugging-port" "62478" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\PADMA~1.DES\\AppData\\Local\\Temp\\rust_mozprofileFiQAYX"
+1667557547582	Marionette	INFO	Marionette enabled
+1667557547588	Marionette	INFO	Listening on port 62487
+WebDriver BiDi listening on ws://127.0.0.1:62478
+Read port: 62487
+1667557547840	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\PADMA~1.DES\\AppData\\Local\\Temp\\rust_mozprofileFiQAYX\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://127.0.0.1:62478/devtools/browser/b92d9027-366e-4b10-ae9e-cb1e7e1f56ef
+console.warn: LoginRecipes: "Falling back to a synchronous message for: https://ifee-prod.web.app."
+console.warn: LoginRecipes: "Falling back to a synchronous message for: https://ifee-prod.web.app."
+1667557599376	Marionette	INFO	Stopped listening on port 62487
+1667562728478	geckodriver	INFO	Listening on 127.0.0.1:63955
+1667562731547	mozrunner::runner	INFO	Running command: "C:\\Users\\padma.DESKTOP-ODC64OD\\AppData\\Local\\Mozilla Firefox\\firefox.exe" "--marionette" "--remote-debugging-port" "63956" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\PADMA~1.DES\\AppData\\Local\\Temp\\rust_mozprofileCJRV2x"
+1667562731865	Marionette	INFO	Marionette enabled
+1667562731870	Marionette	INFO	Listening on port 63965
+Read port: 63965
+WebDriver BiDi listening on ws://127.0.0.1:63956
+1667562731980	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+JavaScript error: , line 0: NS_ERROR_NOT_AVAILABLE
+1667838620865	geckodriver	INFO	Listening on 127.0.0.1:64886
+1667838623939	mozrunner::runner	INFO	Running command: "C:\\Users\\padma.DESKTOP-ODC64OD\\AppData\\Local\\Mozilla Firefox\\firefox.exe" "--marionette" "--remote-debugging-port" "64887" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\PADMA~1.DES\\AppData\\Local\\Temp\\rust_mozprofileP5cKmS"
+1667838624301	Marionette	INFO	Marionette enabled
+1667838624306	Marionette	INFO	Listening on port 64897
+WebDriver BiDi listening on ws://127.0.0.1:64887
+Read port: 64897
+1667838624563	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\PADMA~1.DES\\AppData\\Local\\Temp\\rust_mozprofileP5cKmS\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://127.0.0.1:64887/devtools/browser/59c27782-93fa-441c-bf59-f4618370f8c5
+console.warn: LoginRecipes: "Falling back to a synchronous message for: https://ifee-prod.web.app."
+console.warn: LoginRecipes: "Falling back to a synchronous message for: https://ifee-prod.web.app."
+JavaScript error: resource://gre/actors/DateTimePickerChild.jsm, line 64: TypeError: aElement is null
+1667838703557	Marionette	INFO	Stopped listening on port 64897
+JavaScript error: resource://gre/modules/AsyncShutdown.jsm, line 719: Error: Phase "Sqlite.jsm: wait until all connections are closed" is finished, it is too late to register completion condition "protections.sqlite#0: waiting for shutdown"

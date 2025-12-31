@@ -1,0 +1,100 @@
+# ==========================================================
+"""""
+from selenium import webdriver
+from selenium.webdriver.chrome.service import Service
+from selenium.webdriver.firefox.options import Options
+
+
+class CommonDriver():
+    CHROME = "C:/Driver1/chromedriver_win32/chromedriver.exe"
+    #C:\Driver1\chromedriver_win32
+    EDGE = "C:/Driver1/edgedriver_win64/msedgedriver.exe"
+    FIREFOX ="C:\\Driver1\\geckodriver-v0.32.0-win32\\geckodriver.exe"
+    SCREENSHOT_PATH = 'reports/images/'
+    browserName ="CHROME"
+    def getDriver(self):
+        print("CommonDriver.browserName:", self.browserName)
+        if(self.browserName=="CHROME"):
+            self.driver = webdriver.Chrome(self.CHROME)
+        elif(self.browserName=="EDGE"):
+              self.driver = webdriver.Edge(self.EDGE)
+        elif(self.browserName =="FIREFOX"):
+            options = Options()
+            options.binary_location = r'C:\Users\padma.DESKTOP-ODC64OD\AppData\Local\Mozilla Firefox\firefox.exe'
+            self.driver = webdriver.Firefox(executable_path="C:\\Driver1\\geckodriver-v0.32.0-win32\\geckodriver.exe",
+                                              options=options)
+
+        self.driver.implicitly_wait(5)
+        self.driver.maximize_window()
+        return self.driver
+
+    @staticmethod
+    def read_data_from_excel(file_Name, sheet):
+        dataList = []
+        wb = load_workbook(filename=file_Name)
+        sh = wb[sheet]
+        row_ct = sh.max_row
+        col_ct = sh.max_column
+
+        for i in range(2, row_ct + 1):
+            row = []
+            for j in range(1, col_ct + 1):
+                row.append(sh.cell(row=i, column=j).value)
+            dataList.append(row)
+        return dataList
+
+        """""
+        #__________________________________________________________________
+from selenium import webdriver
+from selenium.webdriver.chrome.service import Service as ChromeService
+from selenium.webdriver.edge.service import Service as EdgeService
+from selenium.webdriver.firefox.service import Service as FirefoxService
+from selenium.webdriver.firefox.options import Options
+from openpyxl import load_workbook  # ensure you have this import
+
+
+class CommonDriver:
+    CHROME = r"C:\Driver1\chromedriver_win32\chromedriver.exe"
+    EDGE = r"C:\Driver1\edgedriver_win64\msedgedriver.exe"
+    FIREFOX = r"C:\Driver1\geckodriver-v0.32.0-win32\geckodriver.exe"
+    SCREENSHOT_PATH = 'reports/images/'
+    browserName = "CHROME"
+
+    def getDriver(self):
+        print("CommonDriver.browserName:", self.browserName)
+
+        if self.browserName == "CHROME":
+            service = ChromeService(executable_path=self.CHROME)
+            self.driver = webdriver.Chrome(service=service)
+
+        elif self.browserName == "EDGE":
+            service = EdgeService(executable_path=self.EDGE)
+            self.driver = webdriver.Edge(service=service)
+
+        elif self.browserName == "FIREFOX":
+            options = Options()
+            options.binary_location = r'C:\Users\padma.DESKTOP-ODC64OD\AppData\Local\Mozilla Firefox\firefox.exe'
+            service = FirefoxService(executable_path=self.FIREFOX)
+            self.driver = webdriver.Firefox(service=service, options=options)
+
+        else:
+            raise ValueError(f"Unsupported browser: {self.browserName}")
+
+        self.driver.implicitly_wait(5)
+        self.driver.maximize_window()
+        return self.driver
+
+    @staticmethod
+    def read_data_from_excel(file_name, sheet_name):
+        dataList = []
+        wb = load_workbook(filename=file_name)
+        sh = wb[sheet_name]
+        row_ct = sh.max_row
+        col_ct = sh.max_column
+
+        for i in range(2, row_ct + 1):
+            row = []
+            for j in range(1, col_ct + 1):
+                row.append(sh.cell(row=i, column=j).value)
+            dataList.append(row)
+        return dataList
